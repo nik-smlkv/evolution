@@ -1,4 +1,4 @@
-import { loadHouse } from "./houses.js?v=1.0.16";
+import { loadHouse } from "./houses.js?v=1.0.17";
 import { tchaikovskyFloorLevels } from "./tchaikovsky-floors.js?v=1.0.5";
 import { closeModal, openModal } from "../modal.js?v=1.0.6";
 import { openPropertyDetails } from "./property-dialogs.js?v=1.0.11";

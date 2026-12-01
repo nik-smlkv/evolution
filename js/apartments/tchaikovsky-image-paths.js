@@ -79,7 +79,7 @@ export default {
   "A128": {"planImg": "./assets/images/projects/tchaikovsky/apartments/plans/a/a128.jpg", "apartmentImg": "./assets/images/projects/tchaikovsky/apartments/previews/prepared/a/a128.webp"},
   "A129": {"planImg": "./assets/images/projects/tchaikovsky/apartments/plans/a/a129.jpg", "apartmentImg": "./assets/images/projects/tchaikovsky/apartments/previews/prepared/a/a129.webp"},
   "A130": {"planImg": "./assets/images/projects/tchaikovsky/apartments/plans/a/a130.jpg", "apartmentImg": "./assets/images/projects/tchaikovsky/apartments/previews/prepared/a/a130.webp"},
-  "A131": {"planImg": "./assets/images/projects/tchaikovsky/apartments/plans/a/a131.jpg", "apartmentImg": "./assets/images/projects/tchaikovsky/apartments/previews/prepared/a/a131.webp"},
+  "A131": {"planImg": "./assets/images/projects/tchaikovsky/apartments/plans/a/a131-v2.jpg", "apartmentImg": "./assets/images/projects/tchaikovsky/apartments/previews/prepared/a/a131-v2.webp"},
   "A132": {"planImg": "./assets/images/projects/tchaikovsky/apartments/plans/a/a132.jpg", "apartmentImg": "./assets/images/projects/tchaikovsky/apartments/previews/prepared/a/a132.webp"},
   "B01": {"planImg": "./assets/images/projects/tchaikovsky/apartments/plans/b/b01.jpg", "apartmentImg": "./assets/images/projects/tchaikovsky/apartments/previews/supplied/b/b1.webp"},
   "B03": {"planImg": "./assets/images/projects/tchaikovsky/apartments/plans/b/b03.jpg", "apartmentImg": "./assets/images/projects/tchaikovsky/apartments/previews/supplied/b/b3.webp"},

@@ -21,7 +21,7 @@ const waitForImage = (image) => image.decode
   });
 
 try {
-  const { catalogReady, refreshCatalogLayout, initializeCatalogModalUrl } = await import("./requestt.js?v=1.0.62");
+  const { catalogReady, refreshCatalogLayout, initializeCatalogModalUrl } = await import("./requestt.js?v=1.0.63");
   await catalogReady;
   await document.fonts.ready;
 

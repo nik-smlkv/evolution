@@ -5,7 +5,7 @@
     "before_files": 3852,
     "before_bytes": 1527010844,
     "production_files": 896,
-    "production_bytes": 310597882,
+    "production_bytes": 310709511,
     "available_tchaikovsky": 308,
     "unavailable_tchaikovsky": 95,
     "available_vivaldi_records": 60,
@@ -469,21 +469,36 @@
       ]
     },
     {
-      "path": "assets/images/projects/tchaikovsky/apartments/plans/a/a131.jpg",
-      "bytes": 249449,
-      "sha256": "23ccd119b5fc710b636ea234f980e3ca4c1139e593566c4bbf99c04930848936",
+      "path": "assets/images/projects/tchaikovsky/apartments/plans/a/a131-v2.jpg",
+      "bytes": 359094,
+      "sha256": "450b096ad6142073af00e7b5f281aeeabcaaf4299f5f9d8821001ebb07b9e7fc",
       "roles": [
         "tchaikovsky/A131/planImg"
       ],
       "selections": [
         {
-          "requested": "assets/images/projects/tchaikovsky/apartments/plans/a/a131.jpg",
-          "chosen": "assets/images/projects/tchaikovsky/apartments/plans/a/a131.jpg",
-          "source_bytes": 249449,
-          "selected_bytes": 249449,
-          "source_sha256": "23ccd119b5fc710b636ea234f980e3ca4c1139e593566c4bbf99c04930848936",
-          "selected_sha256": "23ccd119b5fc710b636ea234f980e3ca4c1139e593566c4bbf99c04930848936",
-          "lossless_webp_candidate_bytes": 531644
+          "requested": "assets/images/projects/tchaikovsky/apartments/plans/a/a131-v2.jpg",
+          "chosen": "assets/images/projects/tchaikovsky/apartments/plans/a/a131-v2.jpg",
+          "source_bytes": 359094,
+          "selected_bytes": 359094,
+          "source_sha256": "450b096ad6142073af00e7b5f281aeeabcaaf4299f5f9d8821001ebb07b9e7fc",
+          "selected_sha256": "450b096ad6142073af00e7b5f281aeeabcaaf4299f5f9d8821001ebb07b9e7fc",
+          "pdf_source": {
+            "path": "assets/sources/originals/projects/tchaikovsky/apartments/pdf/a131-2026-12-01.pdf",
+            "sha256": "19396b5ced1ddc4e436ed57ec7a5cabbcf154cbcbaeb9f20ad9c02e496879048",
+            "page": 1
+          },
+          "rasterization": {
+            "dpi": 144,
+            "width": 1190,
+            "height": 1684
+          },
+          "encoding": {
+            "format": "JPEG",
+            "quality": 95,
+            "chroma_subsampling": "4:4:4",
+            "optimized": true
+          }
         }
       ]
     },
@@ -6781,30 +6796,48 @@
       ]
     },
     {
-      "path": "assets/images/projects/tchaikovsky/apartments/previews/prepared/a/a131.webp",
-      "bytes": 71158,
-      "sha256": "5ae37b931623a1874b0ab723f8cadc00d1fbc10fc0ca27b1dbf53b4dace1494b",
+      "path": "assets/images/projects/tchaikovsky/apartments/previews/prepared/a/a131-v2.webp",
+      "bytes": 73142,
+      "sha256": "be769545cdae0b16954e913f6d4c644deddb5394a16958628148393edee0b506",
       "roles": [
         "tchaikovsky/A131/apartmentImg"
       ],
       "selections": [
         {
-          "requested": "assets/images/projects/tchaikovsky/apartments/previews/prepared/a/a131.png",
-          "chosen": "assets/images/projects/tchaikovsky/apartments/previews/prepared/a/a131.webp",
-          "source_bytes": 125054,
-          "selected_bytes": 71158,
-          "source_sha256": "bd748926dd60f241e927a103a9848ac9730fd4cdc6aafa4ccf9429a038c26973",
-          "selected_sha256": "5ae37b931623a1874b0ab723f8cadc00d1fbc10fc0ca27b1dbf53b4dace1494b",
+          "requested": "assets/sources/generated/a131-2026-12-01/a131-preview.png",
+          "chosen": "assets/images/projects/tchaikovsky/apartments/previews/prepared/a/a131-v2.webp",
+          "source_bytes": 124716,
+          "selected_bytes": 73142,
+          "source_sha256": "d65c56b6b8e8f5fb19306a27cb9a906842747fd74f0a1469cf2ebd12b55cd2dc",
+          "selected_sha256": "be769545cdae0b16954e913f6d4c644deddb5394a16958628148393edee0b506",
           "pixel_exact_proof": {
-            "width": 1063,
+            "width": 1082,
             "height": 1600,
-            "rgba_sha256": "4336076c9f81ac50acf047ebb504973dee8825bc9e124506111a7f76e404ea0f",
+            "rgba_sha256": "ff91d237231340a8e4279df2ae88c0a9e8a3da6a338bda8844b8076752aa2893",
             "metadata": {
               "icc_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
               "exif_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
               "xmp_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
             },
             "orientation": 1
+          },
+          "pdf_source": {
+            "path": "assets/sources/originals/projects/tchaikovsky/apartments/pdf/a131-2026-12-01.pdf",
+            "sha256": "19396b5ced1ddc4e436ed57ec7a5cabbcf154cbcbaeb9f20ad9c02e496879048",
+            "page": 1
+          },
+          "derivation": {
+            "embedded_image": "X8",
+            "source_width": 2897,
+            "source_height": 4096,
+            "crop": [
+              63,
+              0,
+              2833,
+              4096
+            ],
+            "resample": "Lanczos",
+            "max_edge": 1600
           }
         }
       ]
